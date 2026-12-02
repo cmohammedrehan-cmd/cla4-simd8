@@ -1,0 +1,18 @@
+* NGSPICE file created from INV_n10_p20_f1.ext - technology: scmos
+
+.global vdd gnd 
+
+.subckt INV_n10_p20_f1 A Y vdd gnd
+M1000 Y A gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.486p ps=2.88u
+M1001 Y A vdd vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+C0 vdd Y 0.02fF
+C1 A Y 0.07fF
+C2 vdd A 0.06fF
+C3 gnd gnd 0.16fF
+C4 Y gnd 0.18fF
+C5 A gnd 0.33fF
+C6 vdd gnd 0.16fF
+.ends
+

@@ -1,0 +1,45 @@
+[INFO] Final PATH variable: /headless/.local/bin:/foss/tools/bin:/foss/tools/sak:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/foss/tools/kactus2:/foss/tools/klayout:/foss/tools/osic-multitool
+[INFO] Final PYTHONPATH variable: /headless/.local/lib/python3.12/site-packages:/usr/lib/python312.zip:/usr/lib/python3.12:/usr/lib/python3.12/lib-dynload:/usr/local/lib/python3.12/dist-packages:/usr/lib/python3/dist-packages:/foss/tools/ngspyce/local/lib/python3.12/dist-packages:/foss/tools/openems/local/lib/python3.12/dist-packages:/foss/tools/pyopus/local/lib/python3.12/dist-packages:/foss/tools/yosys/share/yosys/python3:/foss/tools/klayout/pymod:/foss/tools/vacask/lib/vacask/python
+Netgen 1.5.324 compiled on Thu Oct 15 02:24:51 PM CEST 2026
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file lay_NOR2_n10_p39.spice for lay_NOR2_n10_p39.spice NOR2_n10_p39
+Reading netlist file ref_NOR2_n10_p39.spice for ref_NOR2_n10_p39.spice NOR2_n10_p39
+
+Reading setup file netgen_setup.tcl
+
+Model nfet pin drain == source
+Model nfet pin drain == source
+No property as found for device nfet
+No property ad found for device nfet
+No property ps found for device nfet
+No property pd found for device nfet
+Model pfet pin drain == source
+Model pfet pin drain == source
+No property as found for device pfet
+No property ad found for device pfet
+No property ps found for device pfet
+No property pd found for device pfet
+Comparison output logged to file NOR2_n10_p39.lvs.log
+Logging to file "NOR2_n10_p39.lvs.log" enabled
+
+Contents of circuit 1:  Circuit: 'NOR2_n10_p39'
+Circuit NOR2_n10_p39 contains 4 device instances.
+  Class: nfet                  instances:   2
+  Class: pfet                  instances:   2
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'NOR2_n10_p39'
+Circuit NOR2_n10_p39 contains 4 device instances.
+  Class: nfet                  instances:   2
+  Class: pfet                  instances:   2
+Circuit contains 6 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Final result: 
+Circuits match uniquely.
+.
+Logging to file "NOR2_n10_p39.lvs.log" disabled
+LVS Done.

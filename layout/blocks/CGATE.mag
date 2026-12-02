@@ -1,0 +1,58 @@
+magic
+tech scmos
+timestamp 0
+use INV_n10_p20_f1  mi
+timestamp 0
+transform 1 0 0 0 1 -133
+box -4 0 22 133
+use NAND2_n20_p20  nd
+timestamp 0
+transform 1 0 18 0 1 -133
+box -4 0 32 133
+use INV_n15_p30_f2  bf
+timestamp 0
+transform 1 0 46 0 1 -133
+box -4 0 32 133
+<< metal1 >>
+rect 0 -9 74 -3
+rect 0 -133 74 -127
+<< metal2 >>
+rect 2 10 7 15
+rect 38 10 43 15
+rect 57 -147 62 -142
+rect 11 -73 16 -68
+rect 20 -83 25 -78
+rect 29 -67 34 -62
+rect 48 -88 53 -83
+rect 57 -73 62 -68
+rect 57 -147 62 -142
+rect 38 -71 43 -66
+rect 38 10 43 15
+rect 2 -88 7 -83
+rect 2 10 7 15
+rect 51 -83 52 -80
+rect 48 -86 52 -77
+rect 20 -81 23 -70
+rect 13 -73 23 -70
+rect 48 -86 51 -76
+rect 31 -79 34 -64
+rect 57 -145 60 -70
+rect 38 -69 41 13
+rect 2 -86 5 13
+<< metal3 >>
+rect 31 -79 51 -76
+<< m3contact >>
+rect 47 -80 52 -75
+rect 30 -80 35 -75
+<< labels >>
+rlabel metal1 0 -9 74 -3 0 vdd
+port 1 nsew
+rlabel metal1 0 -133 74 -127 0 gnd
+port 2 nsew
+rlabel metal2 2 10 7 15 0 MODE
+port 3 nsew
+rlabel metal2 38 10 43 15 0 CO
+port 4 nsew
+rlabel metal2 57 -147 62 -142 0 CI
+port 5 nsew
+<< end >>

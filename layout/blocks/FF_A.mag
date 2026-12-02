@@ -1,0 +1,123 @@
+magic
+tech scmos
+timestamp 0
+use NORH_n10_p40  s1
+timestamp 0
+transform 1 0 0 0 1 -133
+box -4 0 34 133
+use NANDH_n20_p10  s2_0
+timestamp 0
+transform 1 0 30 0 1 -133
+box -4 0 32 133
+use NANDH_n20_p10  s2_1
+timestamp 0
+transform 1 0 58 0 1 -133
+box -4 0 32 133
+use NANDH_n20_p40  s3
+timestamp 0
+transform 1 0 86 0 1 -133
+box -4 0 32 133
+use INV_n18_p24_f2  o
+timestamp 0
+transform 1 0 114 0 1 -133
+box -4 0 32 133
+<< metal1 >>
+rect 0 -9 142 -3
+rect 0 -133 142 -127
+<< metal2 >>
+rect 2 10 7 15
+rect 46 10 51 15
+rect 125 -147 130 -142
+rect 97 -67 102 -62
+rect 116 -88 121 -83
+rect 41 -67 46 -62
+rect 69 -67 74 -62
+rect 88 -83 93 -78
+rect 22 -81 27 -76
+rect 50 -71 55 -66
+rect 78 -71 83 -66
+rect 125 -73 130 -68
+rect 125 -147 130 -142
+rect 2 -82 7 -77
+rect 2 10 7 15
+rect 14 -69 19 -64
+rect 32 -83 37 -78
+rect 60 -83 65 -78
+rect 106 -71 111 -66
+rect 46 10 51 15
+rect 119 -83 120 -80
+rect 42 -62 43 -61
+rect 72 -62 73 -61
+rect 23 -76 24 -75
+rect 53 -72 54 -71
+rect 81 -72 82 -71
+rect 15 -64 16 -63
+rect 35 -84 36 -83
+rect 63 -84 64 -83
+rect 116 -86 120 -77
+rect 42 -65 46 -58
+rect 69 -65 73 -58
+rect 23 -79 27 -72
+rect 50 -75 54 -68
+rect 78 -75 82 -68
+rect 15 -67 19 -60
+rect 32 -87 36 -80
+rect 60 -87 64 -80
+rect 32 -86 38 -78
+rect 32 -87 35 -78
+rect 116 -86 119 -76
+rect 99 -79 102 -64
+rect 69 -65 72 -57
+rect 43 -65 46 -57
+rect 88 -81 91 -57
+rect 50 -76 53 -68
+rect 24 -79 27 -71
+rect 78 -76 81 -68
+rect 125 -145 128 -70
+rect 2 -80 5 13
+rect 32 -81 35 -59
+rect 16 -67 19 -59
+rect 60 -88 63 -80
+rect 32 -88 35 -78
+rect 107 -88 110 -68
+rect 46 -51 49 13
+rect 32 -62 35 -48
+<< metal3 >>
+rect 99 -79 119 -76
+rect 43 -60 72 -57
+rect 69 -60 91 -57
+rect 24 -76 53 -73
+rect 24 -76 27 -71
+rect 50 -76 81 -73
+rect 16 -62 35 -59
+rect 32 -88 63 -85
+rect 60 -88 110 -85
+rect 32 -51 49 -48
+<< m3contact >>
+rect 115 -80 120 -75
+rect 98 -80 103 -75
+rect 68 -61 73 -56
+rect 42 -61 47 -56
+rect 87 -61 92 -56
+rect 49 -77 54 -72
+rect 23 -75 28 -70
+rect 77 -77 82 -72
+rect 31 -63 36 -58
+rect 15 -63 20 -58
+rect 59 -89 64 -84
+rect 31 -89 36 -84
+rect 106 -89 111 -84
+rect 45 -52 50 -47
+rect 31 -52 36 -47
+<< labels >>
+rlabel metal1 0 -9 142 -3 0 vdd
+port 1 nsew
+rlabel metal1 0 -133 142 -127 0 gnd
+port 2 nsew
+rlabel metal2 2 10 7 15 0 D
+port 3 nsew
+rlabel metal2 46 10 51 15 0 CLK
+port 4 nsew
+rlabel metal2 125 -147 130 -142 0 Q
+port 5 nsew
+<< end >>

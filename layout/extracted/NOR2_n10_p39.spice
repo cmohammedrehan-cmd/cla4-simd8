@@ -1,0 +1,25 @@
+* NGSPICE file created from NOR2_n10_p39.ext - technology: scmos
+
+.global vdd gnd 
+
+.subckt NOR2_n10_p39 B A Y vdd gnd
+M1000 Y A a_10_80# vdd pfet w=3.51u l=0.18u
++  ad=1.8954p pd=8.1u as=2.5272p ps=8.46u
+M1001 Y B gnd gnd nfet w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0.972p ps=5.76u
+M1002 a_10_80# B vdd vdd pfet w=3.51u l=0.18u
++  ad=0p pd=0u as=1.8954p ps=8.1u
+M1003 gnd A Y gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 vdd A 0.06fF
+C1 vdd Y 0.02fF
+C2 A Y 0.17fF
+C3 B vdd 0.06fF
+C4 B A 0.02fF
+C5 gnd gnd 0.28fF
+C6 Y gnd 0.19fF
+C7 A gnd 0.31fF
+C8 B gnd 0.36fF
+C9 vdd gnd 0.25fF
+.ends
+

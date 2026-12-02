@@ -1,0 +1,2 @@
+* project-local ngspice settings: one thread per run (sweeps run many ngspice jobs in parallel)
+set num_threads=1

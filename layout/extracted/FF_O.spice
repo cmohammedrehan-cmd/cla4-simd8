@@ -1,0 +1,99 @@
+* NGSPICE file created from FF_O.ext - technology: scmos
+
+.global vdd gnd 
+
+.subckt INV_n15_p20_f1 A Y vdd gnd
+M1000 Y A gnd gnd nfet w=1.35u l=0.18u
++  ad=0.729p pd=3.78u as=0.729p ps=3.78u
+M1001 Y A vdd vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0.972p ps=4.68u
+C0 Y vdd 0.02fF
+C1 vdd A 0.06fF
+C2 Y A 0.07fF
+C3 gnd gnd 0.14fF
+C4 Y gnd 0.18fF
+C5 A gnd 0.33fF
+C6 vdd gnd 0.16fF
+.ends
+
+.subckt NORH_n10_p40 B A Y vdd gnd
+M1000 Y A a_10_80# vdd pfet w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=2.592p ps=8.64u
+M1001 Y B gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.486p ps=2.88u
+M1002 a_10_80# B vdd vdd pfet w=3.6u l=0.18u
++  ad=0p pd=0u as=1.944p ps=8.28u
+C0 A vdd 0.06fF
+C1 A Y 0.11fF
+C2 vdd B 0.06fF
+C3 A B 0.02fF
+C4 Y vdd 0.02fF
+C5 gnd gnd 0.20fF
+C6 Y gnd 0.20fF
+C7 A gnd 0.17fF
+C8 B gnd 0.36fF
+C9 vdd gnd 0.25fF
+.ends
+
+.subckt NANDH_n20_p40 B A Y vdd gnd
+M1000 Y A a_10_20# gnd nfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=1.296p ps=5.04u
+M1001 Y B vdd vdd pfet w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=1.944p ps=8.28u
+M1002 a_10_20# B gnd gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+C0 Y vdd 0.02fF
+C1 Y A 0.16fF
+C2 vdd B 0.06fF
+C3 Y B 0.07fF
+C4 gnd gnd 0.16fF
+C5 A gnd 0.31fF
+C6 Y gnd 0.20fF
+C7 B gnd 0.37fF
+C8 vdd gnd 0.24fF
+.ends
+
+.subckt NANDH_n20_p10 B A Y vdd gnd
+M1000 Y A a_10_20# gnd nfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=1.296p ps=5.04u
+M1001 Y B vdd vdd pfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.486p ps=2.88u
+M1002 a_10_20# B gnd gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0.972p ps=4.68u
+C0 Y vdd 0.02fF
+C1 Y A 0.16fF
+C2 vdd B 0.06fF
+C3 Y B 0.07fF
+C4 gnd gnd 0.16fF
+C5 A gnd 0.31fF
+C6 Y gnd 0.20fF
+C7 B gnd 0.37fF
+C8 vdd gnd 0.24fF
+.ends
+
+.subckt FF_O vdd gnd D CLK Q
+Xo o/A Q vdd gnd INV_n15_p20_f1
+Xs1 D CLK s1/Y vdd gnd NORH_n10_p40
+Xs3 s3/B CLK o/A vdd gnd NANDH_n20_p40
+Xs2_0 CLK s1/Y s3/B vdd gnd NANDH_n20_p10
+Xs2_1 CLK s1/Y s3/B vdd gnd NANDH_n20_p10
+C0 s1/Y CLK 0.28fF
+C1 s1/Y s3/B 0.12fF
+C2 s3/B CLK 0.23fF
+C3 Q o/A 0.03fF
+C4 CLK o/A 0.28fF
+C5 s3/B o/A 0.02fF
+C6 vdd CLK 0.79fF
+C7 s3/B vdd 0.12fF
+C8 Q gnd 0.10fF
+C9 vdd D 0.50fF
+C10 s3/B 0 0.78fF
+C11 s1/Y 0 0.60fF
+C12 gnd 0 0.53fF
+C13 CLK 0 0.24fF
+C14 D 0 0.20fF
+C15 vdd 0 0.53fF
+C16 Q 0 0.68fF
+C17 o/A 0 -0.03fF
+.ends
+

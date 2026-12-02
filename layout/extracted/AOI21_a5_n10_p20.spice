@@ -1,0 +1,39 @@
+* NGSPICE file created from AOI21_a5_n10_p20.ext - technology: scmos
+
+.global vdd gnd 
+
+.subckt AOI21_a5_n10_p20 C B A Y vdd gnd
+M1000 a_2_80# B vdd vdd pfet w=1.8u l=0.18u
++  ad=2.268p pd=9.72u as=1.296p ps=5.04u
+M1001 gnd A Y gnd nfet w=0.45u l=0.18u
++  ad=0.729p pd=4.86u as=0.567p ps=3.24u
+M1002 a_10_30# C gnd gnd nfet w=0.9u l=0.18u
++  ad=0.648p pd=3.24u as=0p ps=0u
+M1003 vdd C a_2_80# vdd pfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 Y A a_2_80# vdd pfet w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1005 Y B a_10_30# gnd nfet w=0.9u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 C vdd 0.06fF
+C1 a_2_80# vdd 0.04fF
+C2 A Y 0.20fF
+C3 a_2_80# Y 0.10fF
+C4 B A 0.07fF
+C5 Y vdd 0.02fF
+C6 A a_2_80# 0.01fF
+C7 B C 0.03fF
+C8 B a_2_80# 0.06fF
+C9 A vdd 0.06fF
+C10 B vdd 0.06fF
+C11 C a_2_80# 0.06fF
+C12 gnd Y 0.05fF
+C13 a_2_80# gnd 0.06fF
+C14 gnd gnd 0.33fF
+C15 Y gnd 0.17fF
+C16 A gnd 0.27fF
+C17 B gnd 0.27fF
+C18 C gnd 0.32fF
+C19 vdd gnd 0.33fF
+.ends
+

@@ -1,0 +1,26 @@
+* NGSPICE file created from INV_n30_p40_f3.ext - technology: scmos
+
+.global vdd gnd 
+
+.subckt INV_n30_p40_f3 A Y vdd gnd
+M1000 vdd A Y vdd pfet w=3.6u l=0.18u
++  ad=4.536p pd=16.92u as=4.536p ps=16.92u
+M1001 Y A gnd gnd nfet w=2.7u l=0.18u
++  ad=3.402p pd=13.32u as=3.402p ps=13.32u
+M1002 Y A gnd gnd nfet w=2.7u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 gnd A Y gnd nfet w=2.7u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 Y A vdd vdd pfet w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 Y A vdd vdd pfet w=3.6u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 vdd Y 0.04fF
+C1 A Y 0.30fF
+C2 vdd A 0.19fF
+C3 gnd gnd 0.17fF
+C4 Y gnd 0.16fF
+C5 A gnd 0.78fF
+C6 vdd gnd 0.32fF
+.ends
+

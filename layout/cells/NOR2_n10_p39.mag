@@ -1,0 +1,86 @@
+magic
+tech scmos
+timestamp 1795957789
+<< checkpaint >>
+rect -71 -67 101 200
+<< nwell >>
+rect -4 74 34 133
+<< ntransistor >>
+rect 8 30 10 40
+rect 18 30 20 40
+<< ptransistor >>
+rect 8 80 10 119
+rect 18 80 20 119
+<< ndiffusion >>
+rect 2 34 8 40
+rect 6 30 8 34
+rect 10 36 12 40
+rect 16 36 18 40
+rect 10 30 18 36
+rect 20 34 26 40
+rect 20 30 22 34
+<< pdiffusion >>
+rect 6 115 8 119
+rect 2 80 8 115
+rect 10 80 18 119
+rect 20 84 26 119
+rect 20 80 22 84
+<< ndcontact >>
+rect 2 30 6 34
+rect 12 36 16 40
+rect 22 30 26 34
+<< pdcontact >>
+rect 2 115 6 119
+rect 22 80 26 84
+<< psubstratepcontact >>
+rect 2 1 6 5
+rect 22 1 26 5
+<< nsubstratencontact >>
+rect 2 125 6 129
+rect 22 125 26 129
+<< polysilicon >>
+rect 8 119 10 122
+rect 18 119 20 122
+rect 8 60 10 80
+rect 6 56 10 60
+rect 8 40 10 56
+rect 18 40 20 80
+rect 8 27 10 30
+rect 18 27 20 30
+<< polycontact >>
+rect 14 60 18 64
+rect 2 56 6 60
+<< metal1 >>
+rect 0 129 30 130
+rect 0 125 2 129
+rect 6 125 22 129
+rect 26 125 30 129
+rect 0 124 30 125
+rect 2 119 6 124
+rect 22 57 26 80
+rect 22 50 26 52
+rect 12 47 26 50
+rect 12 40 16 47
+rect 2 6 6 30
+rect 22 6 26 30
+rect 0 5 30 6
+rect 0 1 2 5
+rect 6 1 22 5
+rect 26 1 30 5
+rect 0 0 30 1
+<< m2contact >>
+rect 14 64 19 69
+rect 2 51 7 56
+rect 22 52 27 57
+<< labels >>
+rlabel metal2 2 51 7 56 0 B
+port 1 nsew
+rlabel metal2 14 64 19 69 0 A
+port 2 nsew
+rlabel metal2 22 52 27 57 0 Y
+port 3 nsew
+rlabel metal1 0 124 30 130 0 vdd
+port 4 nsew
+rlabel metal1 0 0 30 6 0 gnd
+port 5 nsew
+<< end >>

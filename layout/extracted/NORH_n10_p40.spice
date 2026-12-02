@@ -1,0 +1,23 @@
+* NGSPICE file created from NORH_n10_p40.ext - technology: scmos
+
+.global vdd gnd 
+
+.subckt NORH_n10_p40 B A Y vdd gnd
+M1000 Y A a_10_80# vdd pfet w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=2.592p ps=8.64u
+M1001 Y B gnd gnd nfet w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0.486p ps=2.88u
+M1002 a_10_80# B vdd vdd pfet w=3.6u l=0.18u
++  ad=0p pd=0u as=1.944p ps=8.28u
+C0 A vdd 0.06fF
+C1 A Y 0.11fF
+C2 A B 0.02fF
+C3 vdd Y 0.02fF
+C4 vdd B 0.06fF
+C5 gnd gnd 0.20fF
+C6 Y gnd 0.20fF
+C7 A gnd 0.17fF
+C8 B gnd 0.36fF
+C9 vdd gnd 0.25fF
+.ends
+

@@ -1,0 +1,25 @@
+* NGSPICE file created from NOR2_n8_p32.ext - technology: scmos
+
+.global vdd gnd 
+
+.subckt NOR2_n8_p32 B A Y vdd gnd
+M1000 Y A a_10_80# vdd pfet w=2.88u l=0.18u
++  ad=1.5552p pd=6.84u as=2.0736p ps=7.2u
+M1001 gnd A Y gnd nfet w=0.72u l=0.18u
++  ad=0.7776p pd=5.04u as=0.5184p ps=2.88u
+M1002 a_10_80# B vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=6.84u
+M1003 Y B gnd gnd nfet w=0.72u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 vdd A 0.06fF
+C1 vdd Y 0.02fF
+C2 A Y 0.17fF
+C3 B vdd 0.06fF
+C4 B A 0.02fF
+C5 gnd gnd 0.29fF
+C6 Y gnd 0.19fF
+C7 A gnd 0.31fF
+C8 B gnd 0.36fF
+C9 vdd gnd 0.25fF
+.ends
+
